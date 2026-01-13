@@ -1,0 +1,14 @@
+background_opacity 0.5
+decorations "Full"
+decorations_theme_variant "Dark"
+confirm_os_window_close 0
+normal_family "Hurmit Nerd Font"
+bold_family "Hurmit Nerd Font"
+italic_family "Hurmit Nerd Font"
+bold_italic_family "Hurmit Nerd Font"
+font_size 10.0
+
+window_margin_width 4
+single_window_margin_width 0
+active_border_color #d42a2a
+background_tint 0.0
